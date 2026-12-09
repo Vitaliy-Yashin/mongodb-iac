@@ -1,0 +1,7 @@
+- name: Copy config
+  ansible.builtin.template:
+    src: mongodb.conf.j2
+    dest: /etc/mongod.conf
+    group: root
+    owner: root
+    mode: 0644

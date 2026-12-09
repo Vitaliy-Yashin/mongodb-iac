@@ -1,0 +1,50 @@
+# Ansible
+*.retry
+*.log
+.ansible/
+ansible.log
+roles/*/files/*.tar.gz
+roles/*/files/*.zip
+
+# Vault / secrets — НИКОГДА не коммитить
+*.vault
+vault.yml
+secrets.yml
+*.pem
+*.key
+*.crt
+!roles/*/files/*.pub
+
+# Инвентарь с реальными IP/кредами (если не хочешь светить)
+inventory.ini
+hosts.yml
+!inventory.example.ini
+!hosts.example.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# IDE / редакторы
+.vscode/
+.idea/
+*.swp
+.cache
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Тестовые артефакты, дампы, бэкапы
+*.archive
+*.dump
+*.bson
+*.gz
+backups/
+tmp/

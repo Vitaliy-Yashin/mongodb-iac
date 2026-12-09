@@ -1,0 +1,8 @@
+- name: Test MongoDB
+  hosts: 
+    - local
+  become: true
+  roles:
+    - community.mongodb.mongodb_repository
+    - community.mongodb.mongodb_install
+    - systemd_enable
